@@ -807,7 +807,7 @@
 
     @media (max-width: 720px) {
       .nav {
-        inset: 14px;
+        inset: 14px 14px auto 14px;
         height: auto;
         border-radius: 16px;
       }
@@ -934,6 +934,11 @@
   .quote{max-width:100%}
   .footer-actions{flex-direction:column;max-width:none}  /* botões empilhados (não estouram) */
   .footer-actions .btn{width:100%}
+}
+
+/* ===== mobile: foto do hero com altura adequada (não corta o motorista) ===== */
+@media(max-width:760px){
+  .visual.visual-photo{height:320px;background-position:34% 24%}
 }
 </style>
 </head>
